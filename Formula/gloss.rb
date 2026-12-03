@@ -1,20 +1,20 @@
 class Gloss < Formula
   desc "Command glossary and alias helper"
   homepage "https://github.com/Architeg/gloss"
-  version "0.1.1"
+  version "0.1.2"
 
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/Architeg/gloss/releases/download/v0.1.1/gloss-darwin-arm64.zip"
-    sha256 "6224a8c1c421be199746269c6ab7b5843a02f0c8a50a42ddfa984e8f8ffafbd9"
+    url "https://github.com/Architeg/gloss/releases/download/v0.1.2/gloss-darwin-arm64.zip"
+    sha256 "d3ec1ca0f48ac4055718ef07294c33088c56ddc6a2103e10ae7613e5c11080f7"
   elsif OS.mac? && Hardware::CPU.intel?
-    url "https://github.com/Architeg/gloss/releases/download/v0.1.1/gloss-darwin-amd64.zip"
-    sha256 "7afaea937078dc9361ea183471bc222bb46ea57a2ce0607fdf41d6594ab1ba6d"
+    url "https://github.com/Architeg/gloss/releases/download/v0.1.2/gloss-darwin-amd64.zip"
+    sha256 "767f319df3a465b7268366cff10d11d27f23870795cfacbac8e37d574b98b668"
   elsif OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/Architeg/gloss/releases/download/v0.1.1/gloss-linux-amd64.zip"
-    sha256 "37e8a005413f1aaaf66acee1fe2969b8cd7249e29cbe088593243bfdc1b9b096"
+    url "https://github.com/Architeg/gloss/releases/download/v0.1.2/gloss-linux-amd64.zip"
+    sha256 "13d5f9408fcf73527876c8cbfc6579a5facdea8682a466937370825d4843219f"
   elsif OS.linux? && Hardware::CPU.arm?
-    url "https://github.com/Architeg/gloss/releases/download/v0.1.1/gloss-linux-arm64.zip"
-    sha256 "1e72599168d59993ea7c764ea72e52aec9734dfa1759d5678fbcad8b7cd8ec81"
+    url "https://github.com/Architeg/gloss/releases/download/v0.1.2/gloss-linux-arm64.zip"
+    sha256 "984c44bb437fa630949986ea67d6e8336b5cdab27a515f4413cb82527f2d6ef9"
   end
 
   def install
